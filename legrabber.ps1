@@ -1715,7 +1715,6 @@ function Main {
         exit 1
     }
 
-    Get-YtDlp | Out-Null
     if (-not $List) { Initialize-Ffmpeg | Out-Null }
 
     # Batch mode consumes one file (or stdin) and exits with the run's status.

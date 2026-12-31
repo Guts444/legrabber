@@ -382,7 +382,7 @@ legrabber.cmd    launcher (double-click or call from any shell)
 install.cmd      one-time setup: PATH + dependencies
 LICENSE          MIT license for legrabber
 pack.cmd         rebuild dist\legrabber.zip for sharing (developer checkout)
-bin\             yt-dlp.exe and ffmpeg\, fetched on first run
+bin\             yt-dlp.exe and ffmpeg\, fetched as needed
 downloads\       your videos
 .legrabber-archive.txt   created by -Archive; safe to delete to forget everything
 ```
